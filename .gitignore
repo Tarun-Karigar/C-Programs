@@ -1,0 +1,21 @@
+# Simulation outputs
+*.vcd
+*.out
+*.log
+
+# Compiled simulation directories
+work/
+simv/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Tools-generated files
+*.wlf
+*.jou
+*.str
+
+# OS or editor files
+*.swp
+.DS_Store
